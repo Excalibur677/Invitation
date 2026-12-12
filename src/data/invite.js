@@ -14,7 +14,7 @@ export const invite = {
   heroPhoto: '/photos/hero.webp',
   gallery: ['lake-1', 'lake-2', 'rings', 'henna', 'laugh', 'hilltop', 'cafe', 'mirror'],
   families: {
-    groom: 'Ajay Jangra & Sulochna Jangra',
+    groom: 'Ajay Jangra & Sulochana Jangra',
     bride: 'Rajender Kumar & Suman Devi',
   },
   events: [
